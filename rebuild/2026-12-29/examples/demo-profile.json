@@ -1,0 +1,134 @@
+{
+  "mode": "exercise",
+  "customer": "DEMO",
+  "revision": 1,
+  "day": "2030-03-01",
+  "bindings": [
+    {
+      "place": "A",
+      "site": "laike",
+      "owner": "02",
+      "account": "ACCT_A",
+      "branch": "BRANCH_A",
+      "label": "成交金额",
+      "verified": true
+    },
+    {
+      "place": "A",
+      "site": "meituan",
+      "owner": "02",
+      "account": "ACCT_A",
+      "branch": "BRANCH_A",
+      "label": "成交金额（优惠后）",
+      "verified": true
+    },
+    {
+      "place": "A",
+      "site": "dianping",
+      "owner": "02",
+      "account": "ACCT_A",
+      "branch": "BRANCH_A",
+      "label": "成交金额（优惠后）",
+      "verified": true
+    },
+    {
+      "place": "B",
+      "site": "laike",
+      "owner": "07",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "B",
+      "site": "meituan",
+      "owner": "07",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "B",
+      "site": "dianping",
+      "owner": "07",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "C",
+      "site": "laike",
+      "owner": "08",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "C",
+      "site": "meituan",
+      "owner": "08",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "C",
+      "site": "dianping",
+      "owner": "08",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "D",
+      "site": "laike",
+      "owner": "09",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "D",
+      "site": "meituan",
+      "owner": "09",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "D",
+      "site": "dianping",
+      "owner": "09",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "E1",
+      "site": "laike",
+      "owner": "02",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    },
+    {
+      "place": "E2",
+      "site": "laike",
+      "owner": "02",
+      "account": null,
+      "branch": null,
+      "label": null,
+      "verified": false
+    }
+  ]
+}

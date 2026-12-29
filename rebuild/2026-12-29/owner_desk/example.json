@@ -1,0 +1,112 @@
+{
+  "schema": "desk.v1",
+  "workspace": "training",
+  "revision": "demo1",
+  "baseline": "2030-06-09",
+  "current": "2030-06-10",
+  "asOf": "2030-06-11",
+  "metrics": [
+    {
+      "place": "B",
+      "site": "meituan",
+      "metric": "orders",
+      "before": 4,
+      "after": 2,
+      "stage": "checked",
+      "priority": 2,
+      "spentFen": [
+        8800,
+        8800
+      ],
+      "binding": "training/demo1"
+    },
+    {
+      "place": "B",
+      "site": "dianping",
+      "metric": "orders",
+      "before": 3,
+      "after": 3,
+      "stage": "checked",
+      "priority": 4,
+      "spentFen": [
+        1200,
+        1200
+      ],
+      "binding": "training/demo1"
+    },
+    {
+      "place": "C",
+      "site": "meituan",
+      "metric": "orders",
+      "before": 8,
+      "after": 3,
+      "stage": "displayed",
+      "priority": 1,
+      "spentFen": [
+        9600,
+        10900
+      ],
+      "binding": "training/demo1"
+    },
+    {
+      "place": "C",
+      "site": "dianping",
+      "metric": "orders",
+      "before": 2,
+      "after": 0,
+      "stage": "received",
+      "priority": 3,
+      "spentFen": [
+        2400,
+        1100
+      ],
+      "binding": "training/demo1"
+    }
+  ],
+  "history": [
+    {
+      "ref": "D01",
+      "place": "B",
+      "site": "meituan",
+      "action": "budget",
+      "version": "planB2",
+      "maxFen": 10000,
+      "expires": "2030-06-12",
+      "status": "new",
+      "binding": "training/demo1"
+    },
+    {
+      "ref": "D01",
+      "place": "B",
+      "site": "meituan",
+      "action": "budget",
+      "version": "planB2",
+      "maxFen": 10000,
+      "expires": "2030-06-12",
+      "status": "shown",
+      "binding": "training/demo1"
+    },
+    {
+      "ref": "D01",
+      "place": "B",
+      "site": "meituan",
+      "action": "budget",
+      "version": "planB2",
+      "maxFen": 10000,
+      "expires": "2030-06-12",
+      "status": "approved",
+      "binding": "training/demo1"
+    },
+    {
+      "ref": "D01",
+      "place": "B",
+      "site": "meituan",
+      "action": "budget",
+      "version": "planB2",
+      "maxFen": 10000,
+      "expires": "2030-06-12",
+      "status": "approved",
+      "binding": "training/demo1"
+    }
+  ]
+}

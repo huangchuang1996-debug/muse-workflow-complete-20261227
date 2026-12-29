@@ -1,0 +1,8 @@
+{
+  "request":"TEST_A", "site":"dianping", "city":"CITY_A", "category":"CAT_A",
+  "exclusive":true, "locked":false, "challenge":false, "human":false,
+  "panelStart":"off", "panelEnd":"off", "home":true,
+  "first":{"site":"dianping", "request":"TEST_A", "city":"CITY_A", "category":"CAT_A", "branch":null, "source":"PAGE_A", "at":"2030-03-02T10:01:00+08:00"},
+  "detail":{"site":"dianping", "request":"TEST_A", "city":"CITY_A", "category":"CAT_A", "branch":"EXAMPLE_B", "source":"PAGE_B", "at":"2030-03-02T10:02:00+08:00"},
+  "expires":"2030-03-04", "asOf":"2030-03-02T11:00:00+08:00"
+}

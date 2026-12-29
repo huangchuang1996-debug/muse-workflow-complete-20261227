@@ -1,0 +1,221 @@
+{
+  "mode": "exercise",
+  "customer": "DEMO",
+  "revision": 1,
+  "day": "2030-03-01",
+  "asOf": "2030-03-02T11:00:00+08:00",
+  "tasks": [
+    {
+      "task": "DEMO_M0",
+      "place": "A",
+      "site": "laike",
+      "reads": [
+        {
+          "place": "A",
+          "site": "laike",
+          "owner": "02",
+          "account": "ACCT_A",
+          "branch": "BRANCH_A",
+          "label": "成交金额",
+          "customer": "DEMO",
+          "revision": 1,
+          "day": "2030-03-01",
+          "task": "DEMO_M0",
+          "origin": "platform",
+          "logged": true,
+          "at": "2030-03-02T10:02:00+08:00",
+          "source": "DEMO_M0_READ_0",
+          "by": "entry",
+          "unit": "元",
+          "value": "160.25"
+        },
+        {
+          "place": "A",
+          "site": "laike",
+          "owner": "02",
+          "account": "ACCT_A",
+          "branch": "BRANCH_A",
+          "label": "成交金额",
+          "customer": "DEMO",
+          "revision": 1,
+          "day": "2030-03-01",
+          "task": "DEMO_M0",
+          "origin": "platform",
+          "logged": true,
+          "at": "2030-03-02T10:03:00+08:00",
+          "source": "DEMO_M0_READ_1",
+          "by": "owner",
+          "unit": "元",
+          "value": "160.25"
+        }
+      ],
+      "trail": [
+        {
+          "task": "DEMO_M0",
+          "step": "request",
+          "who": "01",
+          "at": "2030-03-02T10:00:00+08:00",
+          "source": "DEMO_M0_RECEIPT_0",
+          "route": "private",
+          "refs": [],
+          "value": null
+        },
+        {
+          "task": "DEMO_M0",
+          "step": "accept",
+          "who": "02",
+          "at": "2030-03-02T10:01:00+08:00",
+          "source": "DEMO_M0_RECEIPT_1",
+          "route": "private",
+          "refs": [],
+          "value": null
+        },
+        {
+          "task": "DEMO_M0",
+          "step": "sent",
+          "who": "02",
+          "at": "2030-03-02T10:04:00+08:00",
+          "source": "DEMO_M0_RECEIPT_2",
+          "route": "private",
+          "refs": [
+            "DEMO_M0_READ_0",
+            "DEMO_M0_READ_1"
+          ],
+          "value": null
+        },
+        {
+          "task": "DEMO_M0",
+          "step": "received01",
+          "who": "01",
+          "at": "2030-03-02T10:05:00+08:00",
+          "source": "DEMO_M0_RECEIPT_3",
+          "route": "private",
+          "refs": [
+            "DEMO_M0_READ_0",
+            "DEMO_M0_READ_1"
+          ],
+          "value": null
+        },
+        {
+          "task": "DEMO_M0",
+          "step": "received03",
+          "who": "03",
+          "at": "2030-03-02T10:06:00+08:00",
+          "source": "DEMO_M0_RECEIPT_4",
+          "route": "private",
+          "refs": [
+            "DEMO_M0_READ_0",
+            "DEMO_M0_READ_1"
+          ],
+          "value": null
+        },
+        {
+          "task": "DEMO_M0",
+          "step": "recomputed",
+          "who": "03",
+          "at": "2030-03-02T10:07:00+08:00",
+          "source": "DEMO_M0_RECEIPT_5",
+          "route": "private",
+          "refs": [
+            "DEMO_M0_READ_0",
+            "DEMO_M0_READ_1"
+          ],
+          "value": "160.25"
+        },
+        {
+          "task": "DEMO_M0",
+          "step": "displayed",
+          "who": "01",
+          "at": "2030-03-02T10:08:00+08:00",
+          "source": "DEMO_M0_RECEIPT_6",
+          "route": "space",
+          "refs": [
+            "DEMO_M0_READ_0",
+            "DEMO_M0_READ_1"
+          ],
+          "value": "160.25"
+        }
+      ]
+    },
+    {
+      "task": "DEMO_M1",
+      "place": "A",
+      "site": "meituan",
+      "reads": [
+        {
+          "place": "A",
+          "site": "meituan",
+          "owner": "02",
+          "account": "ACCT_A",
+          "branch": "BRANCH_A",
+          "label": "成交金额（优惠后）",
+          "customer": "DEMO",
+          "revision": 1,
+          "day": "2030-03-01",
+          "task": "DEMO_M1",
+          "origin": "platform",
+          "logged": true,
+          "at": "2030-03-02T10:12:00+08:00",
+          "source": "DEMO_M1_READ_0",
+          "by": "entry",
+          "unit": "元",
+          "value": "0.00"
+        },
+        {
+          "place": "A",
+          "site": "meituan",
+          "owner": "02",
+          "account": "ACCT_A",
+          "branch": "BRANCH_A",
+          "label": "成交金额（优惠后）",
+          "customer": "DEMO",
+          "revision": 1,
+          "day": "2030-03-01",
+          "task": "DEMO_M1",
+          "origin": "platform",
+          "logged": true,
+          "at": "2030-03-02T10:13:00+08:00",
+          "source": "DEMO_M1_READ_1",
+          "by": "owner",
+          "unit": "元",
+          "value": "0.00"
+        }
+      ],
+      "trail": [
+        {
+          "task": "DEMO_M1",
+          "step": "request",
+          "who": "01",
+          "at": "2030-03-02T10:10:00+08:00",
+          "source": "DEMO_M1_RECEIPT_0",
+          "route": "private",
+          "refs": [],
+          "value": null
+        },
+        {
+          "task": "DEMO_M1",
+          "step": "accept",
+          "who": "02",
+          "at": "2030-03-02T10:11:00+08:00",
+          "source": "DEMO_M1_RECEIPT_1",
+          "route": "private",
+          "refs": [],
+          "value": null
+        },
+        {
+          "task": "DEMO_M1",
+          "step": "sent",
+          "who": "02",
+          "at": "2030-03-02T10:14:00+08:00",
+          "source": "DEMO_M1_RECEIPT_2",
+          "route": "private",
+          "refs": [
+            "DEMO_M1_READ_0",
+            "DEMO_M1_READ_1"
+          ],
+          "value": null
+        }
+      ]
+    }
+  ]
+}
